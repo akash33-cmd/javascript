@@ -1,0 +1,12 @@
+<html>
+    <head>
+    </head>
+    <body>
+        <h1> hii nigga  </h1>
+    <script>
+        console.log("hello world!")
+    </script>
+    <script src = "folder/1index.js">
+    </script>
+    </body> 
+</html>
