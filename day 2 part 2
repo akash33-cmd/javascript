@@ -1,0 +1,8 @@
+const student = {
+    fullName : "Akash ",
+    age : 20 ,
+    cgpa : 8.5,
+    isPass : true ,
+};
+student["isPass"] = false;
+console.log(student);
