@@ -1,0 +1,8 @@
+const product = {
+    fullname : "parker",
+    rating : 7.0,
+    offer : "5%",
+    price : 270 ,
+    isOffer_Available : true,
+};
+console.log(product.price);
